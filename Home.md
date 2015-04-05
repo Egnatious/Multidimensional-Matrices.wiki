@@ -1,6 +1,6 @@
 Welcome to the Multidimensional-Matrices wiki!
 
-This GitHub repository is meant to store the library and code for the storage and manipulation of Multidimensional Matrices. The software is licensed under the MIT License. Feel free to bring up issues with the code, additional feature suggestions, and recommendations to increase efficiency in either calculations or memory.
+This GitHub repository is meant to store the library and code for the storage and manipulation of Multidimensional Matrices. The Matrices are represented using column-major ordering to maintain consistency between the paper used and the code. The software is licensed under the MIT License. Feel free to bring up issues with the code, additional feature suggestions, and recommendations to increase efficiency in either calculations or memory.
 
 The following paper defined the rules used for the program
 Multidimensional Matrix Mathematics:
