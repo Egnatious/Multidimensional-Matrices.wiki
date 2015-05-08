@@ -3,8 +3,10 @@ Visual Studio:
 <br />
 <ol>
 <li>Open the properties for the project implementing the library</li>
-<li></li>
-<li></li>
-<li></li>
-<li></li>
+<li>Change the configuration being modified to "All Configurations"</li>
+<li>Under VC++ Directories add the include and lib directories to the corresponding lists</li>
+<li>Under C/C++->Code Generation->Runtime Library change the configuration to "Multi-threaded DLL"</li>
+<li>Under Linker->Input->Additional Dependencies add "multiDimMatricies.lib" to the list</li>
+<li>Copy multiDimMatricies.dll into the solution Debug and Release directories</li>
+<li>Include "MatrixND.h" in your program and the library is now usable</li>
 </ol>
